@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=LockLemur
+GenericName=Proximity lock
+GenericName[nl]=Vergrendelen op afstand
+Comment=Lock the computer when your phone moves out of reach
+Comment[nl]=Vergrendel de computer als je telefoon buiten bereik raakt
+Exec=locklemur
+Icon=com.infodatek.locklemur
+Terminal=false
+Categories=Qt;KDE;Utility;
+Keywords=bluetooth;lock;phone;proximity;
+Keywords[nl]=bluetooth;vergrendelen;telefoon;afstand;
+StartupNotify=true

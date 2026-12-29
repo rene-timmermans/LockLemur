@@ -1,0 +1,13 @@
+Package: locklemur
+Version: @VERSION@-1
+Section: utils
+Priority: optional
+Architecture: all
+Maintainer: Rene Timmermans <352420374+rene-timmermans@users.noreply.github.com>
+Depends: python3 (>= 3.11), python3-pyside6.qtcore (>= 6.6), python3-pyside6.qtgui (>= 6.6), python3-pyside6.qtwidgets (>= 6.6), python3-pyside6.qtdbus (>= 6.6), qt6-qpa-plugins, bluez
+Recommends: qt6-wayland, systemd
+Homepage: https://github.com/rene-timmermans/LockLemur
+Description: Lock the computer when your phone moves out of Bluetooth reach
+ Measures the Bluetooth signal of a paired phone and locks the session when
+ you walk away without locking it yourself. Counts down first and never unlocks.
+ The desktop interface is available in Dutch and English.
