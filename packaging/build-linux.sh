@@ -17,7 +17,7 @@ case "$family" in
         dnf install -y rpm-build tar gzip python3 python3-pyside6 dejavu-sans-fonts desktop-file-utils
         ;;
     arch)
-        pacman -Syu --noconfirm --needed base-devel pyside6 ttf-dejavu bluez-utils desktop-file-utils
+        pacman -Syu --noconfirm --needed base-devel pyside6 ttf-dejavu bluez bluez-utils desktop-file-utils
         ;;
     *) exit 2 ;;
 esac
