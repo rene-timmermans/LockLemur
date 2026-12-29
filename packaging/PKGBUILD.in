@@ -1,0 +1,16 @@
+pkgname=locklemur
+pkgver=@VERSION@
+pkgrel=1
+pkgdesc='Lock the computer when your phone moves out of Bluetooth reach'
+arch=('any')
+url='https://github.com/rene-timmermans/LockLemur'
+license=('GPL-3.0-or-later')
+depends=('python>=3.11' 'pyside6>=6.6' 'bluez' 'bluez-utils' 'systemd')
+optdepends=('qt6-wayland: run as a native Wayland application')
+source=("locklemur-${pkgver}.tar.gz")
+sha256sums=('@SHA256@')
+
+package() {
+    cd "${srcdir}/locklemur-${pkgver}"
+    sh packaging/stage.sh "${pkgdir}"
+}
